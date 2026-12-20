@@ -6,15 +6,15 @@
 
 <h3>O formato deixa de ser obstáculo. O trabalho volta a ser o trabalho.</h3>
 
-<p>Editor acadêmico gratuito para escrever, revisar e exportar PIM<br>com estrutura guiada, apoio à ABNT e prévia real das páginas.</p>
+<p>Editor acadêmico gratuito para escrever, revisar e exportar PIM em grupo ou individualmente<br>com estrutura guiada, apoio à ABNT e prévia real das páginas.</p>
 
 <p><strong><a href="https://academiz.anunezone.com/criar-conta">Criar conta gratuita →</a></strong>　·　<a href="https://academiz.anunezone.com/ajuda">Central de ajuda</a>　·　<a href="#como-funciona">Como funciona</a></p>
 
-<sub>GRATUITO NESTA VERSÃO　·　PDF E WORD　·　PROJETOS NA SUA CONTA</sub>
+<sub>GRATUITO NESTA VERSÃO　·　PDF E WORD　·　TRABALHO EM GRUPO</sub>
 
 <br><br>
 
-<img alt="Status" src="https://img.shields.io/badge/status-em%20homologa%C3%A7%C3%A3o-625BF6?style=flat-square">
+<img alt="Status" src="https://img.shields.io/badge/status-dispon%C3%ADvel-625BF6?style=flat-square">
 <img alt="Preço" src="https://img.shields.io/badge/pre%C3%A7o-R%24%200-1F6F5C?style=flat-square">
 <img alt="Exportação" src="https://img.shields.io/badge/exporta%C3%A7%C3%A3o-PDF%20%2B%20Word-2F4858?style=flat-square">
 <img alt="Norma" src="https://img.shields.io/badge/norma-ABNT%20%C2%B7%20UNIP-4A4E69?style=flat-square">
@@ -66,6 +66,20 @@ Confira os avisos de preenchimento e qualidade, resolva o que falta e exporte. P
 
 <br>
 
+## Um projeto para o grupo inteiro
+
+1. Em **Meus projetos**, abra **Configurações da conta**, escolha seu nickname e, se quiser, uma foto. Compartilhe seu @ com quem criou o trabalho.
+2. O anfitrião abre **Opções do projeto → Compartilhar projeto** em um documento salvo na conta. Digita o @ do colega, escolhe **Pode visualizar** ou **Pode editar** e clica em **Adicionar**.
+3. O colega recebe um aviso no painel e já pode abrir o trabalho. Cada pessoa usa a própria conta. Quando o servidor confirma uma alteração, as abas abertas atualizam o documento automaticamente.
+
+Se duas pessoas mudarem o mesmo trecho, o editor pode pedir uma decisão. Guardem uma cópia antes de substituir uma versão. Em projetos recebidos, as alterações pendentes ficam só na aba. Esperem a confirmação do salvamento antes de sair.
+
+O anfitrião pode alterar a permissão ou remover o acesso na mesma lista. O projeto e o aviso saem do painel do colega sem uma nova notificação. As contribuições já salvas continuam no trabalho.
+
+[Ver o passo a passo](https://academiz.anunezone.com/ajuda#trabalho-em-grupo)
+
+<br>
+
 ## O editor, dentro da rotina
 
 | Quando você precisa… | O que encontra no Academiz Studio |
@@ -102,16 +116,17 @@ O DOCX declara a fonte escolhida. A prévia e o PDF usam Arimo e Tinos, com mét
 
 <br>
 
-## Privacidade não é uma página no rodapé
+## Privacidade e controle de acesso
 
 | Compromisso | Como funciona |
 | :--- | :--- |
-| **Propriedade por conta** | Cada projeto pertence à conta que o criou. Permissão vem do dono do registro — no banco, nas figuras e na exportação. Esconder botão não é proteção. |
-| **Figuras privadas** | As imagens saem do documento e ficam em armazenamento privado, acessível apenas à conta dona. |
+| **Permissões por projeto** | Cada projeto começa privado. A conta que o criou gerencia a lista de acesso. O servidor verifica as permissões ao consultar e salvar o documento. |
+| **Perfil** | Quem adicionar seu @ verá seu nickname e a foto escolhida. O e-mail não aparece na lista de acesso. Trocar de nickname mantém os acessos. |
+| **Figuras privadas** | Quem recebe acesso pode ver todo o documento, inclusive as figuras. Remover o acesso não apaga cópias já baixadas. |
 | **Exportação sem retenção** | O documento é processado temporariamente e devolvido com `no-store`. O arquivo gerado não fica guardado. |
 | **Coleta mínima** | Registros operacionais usam categorias e identificadores técnicos — sem o texto e sem os títulos dos trabalhos. |
 | **Sem rastreadores** | Não há pixels de rastreamento na interface. A telemetria é server-side. |
-| **Retenção definida** | Conta encerrada: 30 dias. Projeto excluído: 7 dias. Versões de recuperação: 30 dias. Eventos de uso: 30 dias. Backups: 7 dias. |
+| **Retenção** | Os prazos de exclusão, recuperação e atendimento estão na [Política de Privacidade](https://academiz.anunezone.com/privacidade#uso). |
 | **Transparência sobre infraestrutura** | Hospedagem e processamento na rede global da Cloudflare, banco principal no leste da América do Norte e autenticação com Firebase, nos Estados Unidos. |
 
 A política completa, incluindo transferências internacionais e o canal de privacidade, está em [academiz.anunezone.com/privacidade](https://academiz.anunezone.com/privacidade).
@@ -126,19 +141,19 @@ Um editor acadêmico é, na prática, um sistema de layout. Boa parte do trabalh
 | :--- | :--- |
 | **Interface** | React 19, TypeScript, Vite e TipTap. Temas claro e escuro, navegação por teclado, layout responsivo. |
 | **Modelo** | Núcleo compartilhado de normalização, validação e renderização ABNT, usado pelo editor, pela prévia e pela exportação. |
-| **Nuvem** | Cloudflare Workers, banco D1 e Browser Rendering para gerar os arquivos. |
+| **Nuvem** | Cloudflare Workers, Pages, D1 e Browser Run. Durable Objects distribuem os avisos de salvamento para as abas conectadas. |
 | **Documentos** | Paged.js e Chromium para PDF; `docx` para Word, com campo de sumário nativo. |
 | **Contas** | Firebase Authentication, com confirmação de e-mail e recuperação de senha. |
 | **Testes** | Vitest e Playwright nas regras e na integridade da paginação; pgTAP para políticas e funções do banco. |
 
 O que isso significa na prática:
 
-- **112 arquivos de teste automatizados** cobrem documento, paginação, sincronização, sessão, exportação e importação.
+- **113 arquivos de teste automatizados** cobrem documento, paginação, sincronização, sessão, exportação e importação.
 - **Fixtures golden** de HTML e XML fixam a saída do renderizador: uma mudança de layout quebra o teste antes de chegar ao estudante.
 - **O build falha** se uma chave de serviço aparecer no bundle do navegador. A verificação roda em toda compilação.
 - **A restauração de backup é exercitada** em contêiner isolado e sem rede antes de ser considerada válida.
 - **CSP e cabeçalhos de segurança** acompanham a entrega do HTML, inclusive nas páginas pré-renderizadas.
-- **DAST com StackHawk** na API e na interface, usando uma conta sintética própria — sem tocar em trabalhos e contas existentes.
+- **StackHawk** tem configurações para validar a API e a interface em ambiente local com dados sintéticos.
 - **Paginação com limite de tempo** e falha explícita: melhor um erro visível do que um arquivo silenciosamente errado.
 
 <br>
@@ -152,7 +167,7 @@ Um produto honesto diz o que não faz.
 | **Escreve o seu trabalho** | Não há inteligência artificial. O editor organiza e formata; o conteúdo é seu. |
 | **Garante aprovação ou conformidade total** | As checagens cobrem preenchimento e diagramação dos elementos disponíveis, não o manual inteiro da instituição. |
 | **Substitui o roteiro da disciplina** | Estrutura, conteúdo e exigências de entrega continuam definidos pelo professor e pelo curso. |
-| **Edita em grupo ao mesmo tempo** | Não há edição simultânea por várias pessoas nesta versão. |
+| **Transmite cada tecla** | Os participantes recebem a versão confirmada pelo servidor após o salvamento automático. |
 | **Cobra por uso** | Não há assinatura, cobrança ou meio de pagamento nesta versão. |
 | **Exporta todos os projetos em lote** | A portabilidade é feita pelo backup `.pim.json`, projeto a projeto. |
 
@@ -162,6 +177,7 @@ Um produto honesto diz o que não faz.
 
 ## Para quem é
 
+- **Grupos de estudantes** que escrevem capítulos em conjunto ou querem compartilhar o trabalho para leitura.
 - **Estudantes de graduação** que entregam PIM e precisam conciliar o roteiro da disciplina com a formatação da biblioteca.
 - **Quem já tem um trabalho antigo** e quer trazê-lo para um editor que entende a estrutura, sem reescrever do zero.
 - **Quem escreve em mais de um lugar** — casa, faculdade, computador emprestado — e precisa que o projeto esteja na conta, não apenas em uma pasta.
@@ -171,9 +187,9 @@ Um produto honesto diz o que não faz.
 
 ## Roteiro
 
-O que existe hoje é a versão individual: conta gratuita, projetos privados, prévia paginada, PDF, Word e backup. O lançamento acontece em grupos graduais — 10, 30 e 100 contas — para validar custos e estabilidade antes de ampliar.
+A versão atual oferece contas pessoais gratuitas e colaboração por projeto, com permissões de leitura e edição. O grupo pode manter o mesmo arquivo aberto em várias contas.
 
-Estão **fora desta versão**, sem data prometida: acesso institucional e gestão de turmas, edição colaborativa, integrações acadêmicas (Moodle, Canvas), segundo perfil de renderização ABNT e exportação em lote.
+Gestão de turmas, integrações acadêmicas, outros perfis de renderização e exportação em lote continuam fora do escopo desta versão.
 
 <br>
 
@@ -196,14 +212,14 @@ Não. O Academiz abre no navegador do computador. A conta, a sincronização e a
 <details>
 <summary><strong>Funciona sem internet?</strong></summary>
 
-Um projeto já aberto continua guardando alterações no dispositivo. Entrar na conta, sincronizar e exportar exigem conexão. O editor mostra separadamente o que está salvo no dispositivo e o que já chegou à conta.
+Um projeto próprio já aberto pode guardar alterações no dispositivo. Se você recebeu acesso de outra pessoa, mantenha a aba aberta até a conexão voltar e o salvamento ser confirmado. Entrar na conta, sincronizar e exportar exigem conexão. O editor mostra separadamente o que está salvo no dispositivo e o que já chegou à conta.
 
 </details>
 
 <details>
 <summary><strong>Onde ficam meus projetos?</strong></summary>
 
-No armazenamento do navegador e, quando você escolhe guardar na conta, no servidor — com acesso restrito ao dono. Use *Guardar na conta* e espere a confirmação antes de trocar de aparelho.
+Seus projetos ficam no navegador e, quando vinculados à conta, no servidor. Você escolhe quem mais pode ler ou editar cada um. Projetos recebidos aparecem em **Compartilhado comigo**. Use *Guardar na conta* e espere a confirmação antes de trocar de aparelho.
 
 </details>
 
