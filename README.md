@@ -8,7 +8,7 @@
 
 <p>Editor acadêmico gratuito para escrever, revisar e exportar PIM em grupo ou individualmente<br>com estrutura guiada, apoio à ABNT e prévia real das páginas.</p>
 
-<p><strong><a href="https://academiz.anunezone.com/criar-conta">Criar conta gratuita →</a></strong>　·　<a href="https://academiz.anunezone.com/ajuda">Central de ajuda</a>　·　<a href="#como-funciona">Como funciona</a></p>
+<p><strong><a href="https://academiz.anunezone.com/criar-conta">Criar conta gratuita →</a></strong>　·　<a href="https://academiz.anunezone.com/normalizacao">Normalização e formatação</a>　·　<a href="https://academiz.anunezone.com/ajuda">Central de ajuda</a>　·　<a href="#como-funciona">Como funciona</a></p>
 
 <sub>GRATUITO NESTA VERSÃO　·　PDF E WORD　·　TRABALHO EM GRUPO</sub>
 
@@ -97,7 +97,7 @@ O anfitrião pode alterar a permissão ou remover o acesso na mesma lista. O pro
 
 ## O guia da UNIP, traduzido para a tela
 
-O modelo **2026.2** aplica a apresentação em anverso do guia de normalização da Biblioteca da UNIP, revisto em junho de 2025.
+O modelo **2026.2** usa a apresentação em anverso do [guia de normalização da Biblioteca da UNIP](https://www.unip.br/servicos/biblioteca/assets/download/manual_de_normalizacao_abnt.pdf#page=9), revisto em junho de 2025.
 
 | Elemento | Formatação aplicada |
 | :--- | :--- |
@@ -110,7 +110,7 @@ O modelo **2026.2** aplica a apresentação em anverso do guia de normalização
 | **Resumo e abstract** | Um parágrafo, entre 150 e 500 palavras, com palavras-chave separadas por ponto e vírgula. |
 | **Referências** | Alinhadas à esquerda, em espaço simples e com uma linha de separação. |
 
-O DOCX declara a fonte escolhida. A prévia e o PDF usam Arimo e Tinos, com métricas compatíveis com Arial e Times New Roman — o que você vê na tela é o que sai no arquivo.
+Na página [Normalização e formatação](https://academiz.anunezone.com/normalizacao), consulte as medidas aplicadas pelo editor e acesse o guia oficial da Biblioteca. O DOCX declara a fonte escolhida e usa o sumário nativo do Word.
 
 > O Academiz aplica o guia na diagramação dos elementos disponíveis. O roteiro de cada PIM define estrutura, conteúdo e exigências de entrega — e a revisão do manual da instituição continua sendo sua.
 
@@ -278,7 +278,7 @@ Dúvidas, sugestões e suporte: **anunezdeveloper@icloud.com**
 
 <p><strong><a href="https://academiz.anunezone.com/criar-conta">Criar minha conta gratuita →</a></strong></p>
 
-<p><a href="https://academiz.anunezone.com">Site oficial</a>　·　<a href="https://academiz.anunezone.com/ajuda">Central de ajuda</a>　·　<a href="https://academiz.anunezone.com/privacidade">Privacidade</a>　·　<a href="https://academiz.anunezone.com/termos">Termos de uso</a></p>
+<p><a href="https://academiz.anunezone.com">Site oficial</a>　·　<a href="https://academiz.anunezone.com/normalizacao">Normalização e formatação</a>　·　<a href="https://academiz.anunezone.com/ajuda">Central de ajuda</a>　·　<a href="https://academiz.anunezone.com/privacidade">Privacidade</a>　·　<a href="https://academiz.anunezone.com/termos">Termos de uso</a></p>
 
 <p><a href="https://www.anunezone.com/">Anunezone</a>　·　<a href="https://github.com/anunezone">GitHub</a>　·　<a href="https://www.linkedin.com/in/anunezone/">LinkedIn</a>　·　<a href="https://www.instagram.com/anunezone/">Instagram</a></p>
 
