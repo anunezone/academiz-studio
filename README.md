@@ -4,9 +4,9 @@
 
 <h1>Academiz Studio</h1>
 
-<h3>O formato deixa de ser obstáculo. O trabalho volta a ser o trabalho.</h3>
+<h3>Seu espaço para escrever.</h3>
 
-<p>Editor acadêmico gratuito para escrever, revisar e exportar PIM em grupo ou individualmente<br>com estrutura guiada, apoio à ABNT e prévia real das páginas.</p>
+<p>Comece com um modelo de PIM, escreva sozinho ou em grupo e revise a formatação com apoio à ABNT.<br>Confira as páginas em A4 ou A3 antes de exportar em PDF ou Word.</p>
 
 <p><strong><a href="https://academiz.anunezone.com/criar-conta">Criar conta gratuita →</a></strong>　·　<a href="https://academiz.anunezone.com/normalizacao">Normalização e formatação</a>　·　<a href="https://academiz.anunezone.com/ajuda">Central de ajuda</a>　·　<a href="#como-funciona">Como funciona</a></p>
 
@@ -19,6 +19,10 @@
 <img alt="Exportação" src="https://img.shields.io/badge/exporta%C3%A7%C3%A3o-PDF%20%2B%20Word-2F4858?style=flat-square">
 <img alt="Norma" src="https://img.shields.io/badge/norma-ABNT%20%C2%B7%20UNIP-4A4E69?style=flat-square">
 <img alt="Sem IA" src="https://img.shields.io/badge/escrita-sem%20IA-6B7280?style=flat-square">
+
+<p><a href="https://academiz.anunezone.com"><img src="imagens/inicio.png" alt="Página inicial do Academiz Studio com a capa do PIM no editor, ao lado dos recursos de revisão e exportação."></a></p>
+
+<a href="imagens/inicio-celular.png">Ver a página inicial no celular</a>
 
 </div>
 
