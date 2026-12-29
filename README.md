@@ -8,7 +8,9 @@
 
 <p>Comece com um modelo de PIM, escreva sozinho ou em grupo e revise a formatação com apoio à ABNT.<br>Confira as páginas em A4 ou A3 antes de exportar em PDF ou Word.</p>
 
-<p><strong><a href="https://academiz.anunezone.com/criar-conta">Criar conta gratuita →</a></strong>　·　<a href="https://academiz.anunezone.com/normalizacao">Normalização e formatação</a>　·　<a href="https://academiz.anunezone.com/ajuda">Central de ajuda</a>　·　<a href="#como-funciona">Como funciona</a></p>
+<p><strong><a href="https://academiz.anunezone.com/criar-conta">Criar conta gratuita →</a></strong>　·　<a href="https://academiz.anunezone.com/entrar">Entrar</a></p>
+
+<p><a href="#como-funciona">Como funciona</a>　·　<a href="https://academiz.anunezone.com/normalizacao">Formatação ABNT</a>　·　<a href="https://academiz.anunezone.com/sobre">Sobre</a>　·　<a href="https://academiz.anunezone.com/ajuda">Ajuda</a></p>
 
 <sub>GRATUITO NESTA VERSÃO　·　PDF E WORD　·　TRABALHO EM GRUPO</sub>
 
@@ -42,11 +44,13 @@ No **Academiz Studio**, o formato é o ponto de partida. Você começa de um mod
 
 ## Como funciona
 
+No primeiro acesso, siga o tutorial em **Meus projetos**. Para rever uma etapa, abra **Tutorial** na tela em que estiver.
+
 <table>
 <tr>
 <td width="33%" valign="top">
 
-**01　Estruture**
+**01　Comece pela estrutura**
 
 Informe curso, semestre e tipo de trabalho. O modelo traz identificação, resumo, abstract, capítulos, referências, apêndices e anexos na ordem certa. Os capítulos podem seguir o roteiro da disciplina.
 
@@ -60,7 +64,7 @@ Texto rico, citações longas, tabelas e figuras com várias imagens. O painel d
 </td>
 <td width="33%" valign="top">
 
-**03　Entregue**
+**03　Exporte o trabalho**
 
 Confira os avisos de preenchimento e qualidade, resolva o que falta e exporte. PDF com paginação renderizada, Word com campo de sumário nativo ou backup `.pim.json` para continuar depois.
 
@@ -72,7 +76,7 @@ Confira os avisos de preenchimento e qualidade, resolva o que falta e exporte. P
 
 ## Um projeto para o grupo inteiro
 
-1. Em **Meus projetos**, abra **Configurações da conta**, escolha seu nickname e, se quiser, uma foto. Compartilhe seu @ com quem criou o trabalho.
+1. Em **Meus projetos**, abra **Configurações da conta**, confira seu nome de usuário e, se quiser, uma foto. Compartilhe seu @ com quem criou o trabalho.
 2. O anfitrião abre **Opções do projeto → Compartilhar projeto** em um documento salvo na conta. Digita o @ do colega, escolhe **Pode visualizar** ou **Pode editar** e clica em **Adicionar**.
 3. O colega recebe um aviso no painel e já pode abrir o trabalho. Cada pessoa usa a própria conta. Quando o servidor confirma uma alteração, as abas abertas atualizam o documento automaticamente.
 
@@ -80,7 +84,11 @@ Se duas pessoas mudarem o mesmo trecho, o editor pode pedir uma decisão. Guarde
 
 O anfitrião pode alterar a permissão ou remover o acesso na mesma lista. O projeto e o aviso saem do painel do colega sem uma nova notificação. As contribuições já salvas continuam no trabalho.
 
-[Ver o passo a passo](https://academiz.anunezone.com/ajuda#trabalho-em-grupo)
+**Convite por link**
+
+Em **Compartilhar projeto → Link de convite**, escolha a permissão e o limite de pessoas. Clique em **Criar link** e depois em **Copiar link**. Envie o endereço apenas aos convidados. Cada pessoa precisa entrar na própria conta para aceitar.
+
+[Ver o passo a passo na Ajuda](https://academiz.anunezone.com/ajuda#trabalho-em-grupo)
 
 <br>
 
@@ -125,7 +133,7 @@ Na página [Normalização e formatação](https://academiz.anunezone.com/normal
 | Compromisso | Como funciona |
 | :--- | :--- |
 | **Permissões por projeto** | Cada projeto começa privado. A conta que o criou gerencia a lista de acesso. O servidor verifica as permissões ao consultar e salvar o documento. |
-| **Perfil** | Quem adicionar seu @ verá seu nickname e a foto escolhida. O e-mail não aparece na lista de acesso. Trocar de nickname mantém os acessos. |
+| **Perfil** | Quem adicionar seu @ verá seu nome de usuário e a foto escolhida. O e-mail não aparece na lista de acesso. Trocar de nome de usuário mantém os acessos. |
 | **Figuras privadas** | Quem recebe acesso pode ver todo o documento, inclusive as figuras. Remover o acesso não apaga cópias já baixadas. |
 | **Exportação sem retenção** | O documento é processado temporariamente e devolvido com `no-store`. O arquivo gerado não fica guardado. |
 | **Coleta mínima** | Registros operacionais usam categorias e identificadores técnicos — sem o texto e sem os títulos dos trabalhos. |
@@ -282,7 +290,7 @@ Dúvidas, sugestões e suporte: **anunezdeveloper@icloud.com**
 
 <p><strong><a href="https://academiz.anunezone.com/criar-conta">Criar minha conta gratuita →</a></strong></p>
 
-<p><a href="https://academiz.anunezone.com">Site oficial</a>　·　<a href="https://academiz.anunezone.com/normalizacao">Normalização e formatação</a>　·　<a href="https://academiz.anunezone.com/ajuda">Central de ajuda</a>　·　<a href="https://academiz.anunezone.com/privacidade">Privacidade</a>　·　<a href="https://academiz.anunezone.com/termos">Termos de uso</a></p>
+<p><a href="https://academiz.anunezone.com">Site oficial</a>　·　<a href="https://academiz.anunezone.com/normalizacao">Formatação ABNT</a>　·　<a href="https://academiz.anunezone.com/sobre">Sobre</a>　·　<a href="https://academiz.anunezone.com/ajuda">Ajuda</a>　·　<a href="https://academiz.anunezone.com/privacidade">Privacidade</a>　·　<a href="https://academiz.anunezone.com/termos">Termos de uso</a></p>
 
 <p><a href="https://www.anunezone.com/">Anunezone</a>　·　<a href="https://github.com/anunezone">GitHub</a>　·　<a href="https://www.linkedin.com/in/anunezone/">LinkedIn</a>　·　<a href="https://www.instagram.com/anunezone/">Instagram</a></p>
 
