@@ -79,18 +79,18 @@ Confira os avisos de preenchimento e qualidade, resolva o que falta e exporte. P
 ## Um projeto para o grupo inteiro
 
 1. Em **Meus projetos**, selecione sua foto ou a inicial do seu nome de usuário para abrir **Configurações da conta**. Confira seu @ e compartilhe-o com quem criou o trabalho.
-2. O anfitrião abre **Opções do projeto → Compartilhar projeto** em um documento salvo na conta. Digita o @ do colega, escolhe **Pode visualizar** ou **Pode editar** e clica em **Adicionar**.
+2. O anfitrião abre **Opções do projeto → Compartilhar projeto** em um documento salvo na conta. Confere o título do projeto e, em **Por usuário**, digita o @ do colega, escolhe **Pode visualizar** ou **Pode editar** e clica em **Adicionar**.
 3. O colega recebe um aviso no painel e já pode abrir o trabalho. Cada pessoa usa a própria conta. Quando o servidor confirma uma alteração, as abas abertas atualizam o documento automaticamente.
 
 Se duas pessoas mudarem o mesmo trecho, o editor pode pedir uma decisão. Guardem uma cópia antes de substituir uma versão. Em projetos recebidos, as alterações pendentes ficam só na aba. Esperem a confirmação do salvamento antes de sair.
 
-O anfitrião pode alterar a permissão ou remover o acesso na mesma lista. O projeto e o aviso saem do painel do colega sem uma nova notificação. As contribuições já salvas continuam no trabalho.
+Em **Pessoas com acesso**, o anfitrião pode alterar a permissão ou remover o acesso de um colega. O projeto e o aviso saem do painel do colega sem uma nova notificação. As contribuições já salvas continuam no trabalho.
 
 **Convite por link**
 
-Em **Compartilhar projeto → Link de convite**, escolha a permissão e o limite de pessoas. Clique em **Criar link** e depois em **Copiar link**. Envie o endereço apenas aos convidados. Cada pessoa precisa entrar na própria conta para aceitar.
+Em **Compartilhar projeto → Link de convite**, escolha a permissão. Em **Limite de pessoas**, digite o número de vagas ou use os botões **−** e **+**. Clique em **Criar link** e depois em **Copiar link**. Envie o endereço apenas aos convidados. Cada pessoa precisa entrar na própria conta para aceitar.
 
-[Ver o passo a passo na Ajuda](https://academiz.anunezone.com/ajuda#trabalho-em-grupo)
+[Ver convite por usuário](imagens/compartilhar-usuario.png) · [Ver convite por link](imagens/compartilhar-link.png) · [Ver o passo a passo na Ajuda](https://academiz.anunezone.com/ajuda#trabalho-em-grupo)
 
 <br>
 
