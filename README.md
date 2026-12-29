@@ -44,7 +44,9 @@ No **Academiz Studio**, o formato é o ponto de partida. Você começa de um mod
 
 ## Como funciona
 
-No primeiro acesso, siga o tutorial em **Meus projetos**. Para rever uma etapa, abra **Tutorial** na tela em que estiver.
+No primeiro acesso, siga o tutorial em [Meus projetos](https://academiz.anunezone.com/app). Para rever uma etapa, abra **Tutorial** no painel ou no editor.
+
+Já tem um arquivo `.pim.json`? [Importe seu trabalho](https://academiz.anunezone.com/app/importar) e confira o título antes de abrir a cópia no editor. Se usava a versão anterior no mesmo aparelho, veja as [opções de recuperação](https://academiz.anunezone.com/ajuda).
 
 <table>
 <tr>
@@ -76,7 +78,7 @@ Confira os avisos de preenchimento e qualidade, resolva o que falta e exporte. P
 
 ## Um projeto para o grupo inteiro
 
-1. Em **Meus projetos**, abra **Configurações da conta**, confira seu nome de usuário e, se quiser, uma foto. Compartilhe seu @ com quem criou o trabalho.
+1. Em **Meus projetos**, selecione sua foto ou a inicial do seu nome de usuário para abrir **Configurações da conta**. Confira seu @ e compartilhe-o com quem criou o trabalho.
 2. O anfitrião abre **Opções do projeto → Compartilhar projeto** em um documento salvo na conta. Digita o @ do colega, escolhe **Pode visualizar** ou **Pode editar** e clica em **Adicionar**.
 3. O colega recebe um aviso no painel e já pode abrir o trabalho. Cada pessoa usa a própria conta. Quando o servidor confirma uma alteração, as abas abertas atualizam o documento automaticamente.
 
